@@ -14,21 +14,20 @@ I build software end to end — backend, AI, web and mobile — and ship it to r
 
 - 💼 **Now — AI Software Engineer at the.ez AI Solutions:** I work on several AI projects for clients in Romania and the US. Currently an **AI-assisted email inbox** for a US company: client emails become tracked inquiries, and AI matches each request to the right options and drafts the reply. I also built the core of an **AI document platform for public procurement** — expert technical documentation in, legally binding 100–200+ page documents out: the Python backend (**FastAPI · PostgreSQL / Supabase**), the configuration-driven architecture and the **agentic workflow layer over Google Gemini** (model routing, structured JSON outputs, context caching, per-stage reasoning budgets, automated QA), plus the DOCX output.
 - ❄️ **Co-founder:** [Snow Globe Solutions](https://snowglobe.ro) — web design and AI integration agency in Brașov. I lead the technical side, from the first client meeting to launch and support.
-- 🚀 **Shipped in 2026, on my own:** a Chrome extension in the Chrome Web Store, a mobile app in the App Store and Google Play, a subscription community website and an AI movie encyclopedia — all below.
+- 🚀 **Shipped in 2026:** a Chrome extension in the Chrome Web Store, a mobile app in the App Store and Google Play, a subscription community website and an AI movie encyclopedia — all below.
 - 🔍 **Background:** software testing (**ISTQB® CTFL**) — I like to pay attention to the smallest details.
 - 📚 **Learning now:** C++ fundamentals · SQL and databases with Supabase (Coursera)
 
 ## 🚀 Featured projects
 
-### 🧾 Cât am cheltuit pe eMAG — [Chrome Web Store](https://chromewebstore.google.com/detail/inobiooepjgahppeagamidakpcjdbjie) · [source](https://github.com/poprobert0412/cheltuieli-emag)
-How much did you *really* spend on eMAG? A Chrome extension that reads your orders and returns and computes what you actually paid for what you kept — after discounts, vouchers, cancellations and refunds. **Open source (GPL-3.0), feedback welcome.**
+### 🧾 Cât am cheltuit pe eMAG — [Chrome Web Store](https://chromewebstore.google.com/detail/inobiooepjgahppeagamidakpcjdbjie) · [snowglobe.ro](https://snowglobe.ro/proiecte/cat-am-cheltuit-pe-emag)
+How much did you *really* spend on eMAG? A Chrome extension that reads your orders and returns and computes what you actually paid for what you kept — after discounts, vouchers, cancellations and refunds. **Free, published by Snow Globe Solutions — feedback welcome.**
 
-<a href="https://github.com/poprobert0412/cheltuieli-emag"><img src="assets/cheltuieli-emag.png" alt="Cât am cheltuit pe eMAG — report on demo data" width="100%"></a>
+<a href="https://snowglobe.ro/proiecte/cat-am-cheltuit-pe-emag"><img src="assets/cheltuieli-emag.png" alt="Cât am cheltuit pe eMAG — report on demo data" width="100%"></a>
 
 - **Manifest V3** extension: service worker, Chrome side panel, a single host permission (`emag.ro`)
 - **Everything runs in your browser** — no server, no telemetry; saved data encrypted locally with **AES-GCM**
 - Spending by category, year, seller and product · price history · budgets · Black Friday planner with target prices · returns to follow up · yearly recap as PNG
-- Started as a **Python desktop app** (still included); parser parity tests keep the Python and JavaScript versions in sync
 - CI on Windows, macOS and Linux · independent project, not affiliated with eMAG
 
 ### 🥯 Bagelo — 3D scroll website · [bagelo.ro](https://bagelo.ro)
